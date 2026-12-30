@@ -1,0 +1,22 @@
+{
+  "upstream_all_git_blob_hashes": "PASS",
+  "main_firmware_and_headers_identical_to_upstream": "PASS",
+  "board_properties": "LOLIN S2 Mini, 4MB flash, PSRAM, USB CDC enabled, default partitions",
+  "compiler_archive_sha256": "PASS official checksum",
+  "platform_archive_sha256": "PASS official checksum",
+  "esptool_archive_sha256": "PASS official checksum",
+  "S2_SDK_member_crc": "PASS",
+  "PowerShell_syntax": "PASS",
+  "compilation": "PASS: all three sketches compiled successfully outside Codex sandbox; build.log and BUILD-STATUS.txt verified",
+  "physical_upload": {
+    "status": "PASS_FLASH_VERIFY",
+    "sketch": "sesame-hardware-check",
+    "port": "COM5",
+    "verified_regions": 4,
+    "timestamp": "2026-11-04T08:48:46.8427381+05:00",
+    "source": "upload-last.log and UPLOAD-STATUS.json",
+    "manual_reset_and_visual_OLED_test": "PENDING"
+  },
+  "physical_motor_and_power_validation": "NOT RUN",
+  "binary_validation": "PASS: ESP32-S2 chip ID, 4MB merged images, app size and bootloader/partition/application offsets verified"
+}

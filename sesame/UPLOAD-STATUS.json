@@ -1,0 +1,9 @@
+{
+    "port":  "COM5",
+    "manualResetRequired":  true,
+    "exitCode":  0,
+    "sketch":  "sesame-hardware-check",
+    "timestamp":  "2026-11-04T08:53:51.0752388+05:00",
+    "verifiedRegions":  4,
+    "status":  "PASS_FLASH_VERIFY"
+}

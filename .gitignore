@@ -1,0 +1,12 @@
+# Local toolchains and generated files
+sesame/toolchain/
+sesame/tools/
+sesame/artifacts/
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pio/
+*.log
+.env
+.env.*

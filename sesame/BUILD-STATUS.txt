@@ -1,0 +1,1 @@
+PASS: all three sketches compiled for LOLIN S2 Mini with USB CDC enabled. 2026-11-04T02:56:13.6117641+05:00. Hardware not flashed or physically tested.

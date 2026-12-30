@@ -1,0 +1,7 @@
+{
+    "port":  "COM6",
+    "status":  "I2C_NO_OLED_ACK",
+    "capturedCharacters":  113,
+    "log":  "D:\\Personal\\sesame\\oled-diagnostic.log",
+    "timestamp":  "2026-11-04T08:56:36.2849423+05:00"
+}
