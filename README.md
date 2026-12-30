@@ -16,6 +16,10 @@ It walks, turns, waves, dances and displays animated faces. Control it through t
 
 Watch: [Crab wave](crab%20wave.mp4) | [Robot demo](crab%20robot%20seasme%20by%20zain.mp4)
 
+### 3D printing
+
+<img src="3d-printing/printer.jpeg" alt="3D printer" width="360">
+
 ## Build and use
 
 Use Arduino IDE 2.x with the ESP32 core, ESP32Servo, Adafruit SSD1306 and GFX libraries. See the [firmware guide](firmware/README.md).
